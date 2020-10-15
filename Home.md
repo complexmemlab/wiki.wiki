@@ -1,3 +1,5 @@
 # Welcome to the Complex Memory Lab wiki!
 
+This wiki is a work in progress. If you have any suggestions or requests for content to add, please drop a line in the CML slack workspace or bring it up during lab meeting.
+
 ### Random 
