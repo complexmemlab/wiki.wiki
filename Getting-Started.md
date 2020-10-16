@@ -12,7 +12,7 @@ Welcome to the Complex Memory Lab! Here's what to do to get started.
 1. Ask the lab manager to give you access to the lab calendars (remind them that we have separate calendars for lab events and for participant scheduling).
 1. Ask the lab manager to add you to the [Complex Memory Lab slack](http://complexmemorylab.slack.com).
 1. Create a GitHub account and ask the lab manager to add you to the [lab GitHub](https://github.com/complexmemlab).
-1. Ask the lab manager to give you access to the [CML Box folders](wustl.app.box.com/). 
+1. Ask the lab manager to give you access to the [CML Box folders](http://wustl.app.box.com/). 
     * _Recommended: Install the [Box desktop app](https://www.box.com/resources/downloads)._
 1. Ask the lab manager to create a lab notebook for you in OneNote. 
     * _Recommended: Install the OneNote desktop app on your computer._
