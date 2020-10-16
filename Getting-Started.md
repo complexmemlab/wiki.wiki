@@ -1,4 +1,3 @@
-# Getting Started
 Welcome to the Complex Memory Lab! Here's what to do to get started.
 
 1. Read the [lab manual](https://github.com/complexmemlab/wiki/blob/master/CML_Manual.pdf).
