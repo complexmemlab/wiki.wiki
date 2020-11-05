@@ -16,4 +16,5 @@ Welcome to the Complex Memory Lab! Here's what to do to get started.
 1. Ask the lab manager to create a lab notebook for you in OneNote. 
     * _Recommended: Install the OneNote desktop app on your computer._
 1. Create an account in [MyIRB](https://myirb.wusm.wustl.edu/home.page) and ask the lab manager to add you to the appropriate protocol(s).
+1. Ask the lab manager to add you to the complexmemlab@wustl.edu inbox.
 
