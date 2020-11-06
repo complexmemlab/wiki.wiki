@@ -30,5 +30,5 @@
 [Number Span Test](https://github.com/complexmemlab/wiki/blob/master/neuropsych/number%20span%20test.pdf)<br>
 [Multilingual Naming Test (MINT) images](https://github.com/complexmemlab/wiki/blob/master/neuropsych/MINT_sp_images.pdf)<br>
 [Trail Making Test](https://github.com/complexmemlab/wiki/blob/master/neuropsych/Trail%20making%20test.pdf)<br>
-[Verbal Fluency Test](https://github.com/complexmemlab/wiki/blob/master/neuropsych/Trail%20making%20test.pdf)<br>
+[Verbal Fluency Test](https://github.com/complexmemlab/wiki/blob/master/neuropsych/number%20span%20test.pdf)<br>
 
