@@ -7,7 +7,7 @@ Before you are able to run participants, you will need to add a consent informat
 1. Return to the main task page and click "Informed Consent":
 <img src="https://github.com/complexmemlab/wiki/blob/master/consents/cognition.run_consent.png" width="800">
 
-3. Here, you will be able to display the appropriate consent information sheet using Markdown. Replace the URL in the code below with the correct URL for your task.
+4. Here, you will be able to display the appropriate consent information sheet using Markdown. Replace the URL in the code below with the correct URL for your task.
 ```
 ## Before you begin, please read and acknowledge the consent form.
 ![Consent information sheet](https://3xphz0voic.cognition.run/consent_information_sheet_online_CML.jpg)
