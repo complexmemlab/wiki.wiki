@@ -1,5 +1,5 @@
-[WUSTL IRB](myirb.wusm.wustl.edu/) - All lab members must make an account and ask the lab manager to add them to the appropriate protocol(s) before they can work with participants or their data.<br>
-[WUSTL REDCap](redcap.wustl.edu/) - Electronic consents, demographics forms, and the survey of autobiographical memory (SAM) are all administered via REDCap.
+[WUSTL IRB](https://myirb.wusm.wustl.edu/) - All lab members must make an account and ask the lab manager to add them to the appropriate protocol(s) before they can work with participants or their data.<br>
+[WUSTL REDCap](https://redcap.wustl.edu/) - Electronic consents, demographics forms, and the survey of autobiographical memory (SAM) are all administered via REDCap.
 
 ***
 
