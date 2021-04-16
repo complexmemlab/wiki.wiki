@@ -20,7 +20,7 @@ Before you are able to run participants, you will need to add a consent informat
 4. Here, you will be able to display the appropriate consent information sheet using Markdown. Replace the URL in the code below with the correct URL for your task.
 ```
 ## Before you begin, please read and acknowledge the consent form.
-![Consent information sheet](https://3xphz0voic.cognition.run/consent_information_sheet_online_CML.jpg)
+![Consent information sheet](https://a8jhcgqiew.cognition.run/consent_information_sheet_online_CML.jpg)
 ```
 
 And that's it! Cognition.run will automatically display an informed consent page once text is entered into the box.
