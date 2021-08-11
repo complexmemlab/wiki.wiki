@@ -18,6 +18,15 @@
 [fMRI study recruitment flyer](https://github.com/complexmemlab/wiki/blob/master/recruitment/Recruitment%20flyer%20-%20fMRI.pdf)<br>
 [fMRI study recruitment flyer for older adults](https://github.com/complexmemlab/wiki/blob/master/recruitment/Recruitment%20flyer%20-%20fMRI%20-%20older.pdf)<br>
 
+**Participant Parking:**<br>
+Parking permits for the Psychology Building must be reserved using the [PBS Participant Parking Scheduler](http://psychnet.wustl.edu/parking).<br>
+&nbsp; _note: you must be signed in to the [PBS intranet](http://psychnet.wustl.edu/new/) to use this resource._<br>
+&nbsp; [Psychology Building parking permit](https://github.com/complexmemlab/wiki/blob/master/parking/Danforth_parking_permit.pdf)<br>
+&nbsp; [Psychology Building parking map](https://github.com/complexmemlab/wiki/blob/master/parking/Psychology_Building_Parking_Map.png)<br>
+Parking spaces for the East Building must be requested when the Bay 3 reservation is made.<br>
+&nbsp; [East Building parking permit](https://github.com/complexmemlab/wiki/blob/master/parking/East_Building_parking_permit.pdf)<br>
+&nbsp; [East Building parking map](https://github.com/complexmemlab/wiki/blob/master/parking/East_Building_Parking_Map.png)<br>
+
 **Demographics Forms and SAM:**<br>
 [Demographics form](https://github.com/complexmemlab/wiki/blob/master/demographic/Demographic%20form.pdf)<br>
 [Survey of Autobiographical Memory (SAM) questionnaire](https://github.com/complexmemlab/wiki/blob/master/demographic/SAMQuestionnaire_2013.pdf)<br>
