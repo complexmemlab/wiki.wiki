@@ -4,9 +4,10 @@
 ***
 
 **Consents:**<br>
-[Informed Consent - Behavior](https://github.com/complexmemlab/wiki/blob/master/consents/Informed%20consent-CML_behavior.pdf)<br>
-[Informed Consent - fMRI](https://github.com/complexmemlab/wiki/blob/master/consents/Informed%20consent-CML_fMRI.pdf)<br>
-[Consent information sheet for online studies](https://github.com/complexmemlab/wiki/blob/master/consents/consent%20information%20sheet-online-CML.pdf)<br>
+[Informed Consent - Behavior (PDF)](https://github.com/complexmemlab/wiki/blob/master/consents/Informed%20consent-CML_behavior.pdf)<br>
+[Informed Consent - fMRI (PDF)](https://github.com/complexmemlab/wiki/blob/master/consents/Informed%20consent-CML_fMRI.pdf)<br>
+[Consent information sheet for online studies (PDF)](https://github.com/complexmemlab/wiki/blob/master/consents/consent%20information%20sheet-online-CML.pdf)<br>
+[Consent information sheet for online studies (JPEG)](https://github.com/complexmemlab/wiki/blob/master/consents/consent_information_sheet_online_CML.jpg)
 [How to add informed consent to Cognition.run experiments](https://github.com/complexmemlab/wiki/wiki/Running-Experiments-on-Cognition.run#adding-a-consent-information-sheet-to-cognitionrun)<br>
 
 **Recruitment Materials:**<br>
