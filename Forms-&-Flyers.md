@@ -13,6 +13,7 @@
 
 **Recruitment Materials:**<br>
 [Phone Screen](https://github.com/complexmemlab/wiki/blob/master/consents/consent%20for%20phone%20screen%20-%20CML.pdf) - our recruitment script and fMRI study eligibility questionnaire.<br>
+[MRI Screen](https://github.com/complexmemlab/wiki/blob/master/recruitment/MRI_Screening_q.pdf) - WUSM's fMRI screening questionnaire. Participants are required to complete this questionnaire during recruitment and before entering the fMRI scanner.<br>
 [Email script](https://github.com/complexmemlab/wiki/blob/master/recruitment/email%20script-CML.pdf) - our general recruitment email script.<br>
 [Behavioral study recruitment flyer](https://github.com/complexmemlab/wiki/blob/master/recruitment/Recruitment%20flyer%20-%20behavioral.pdf)<br>
 [Behavioral study recruitment flyer for older adults](https://github.com/complexmemlab/wiki/blob/master/recruitment/Recruitment%20flyer%20-%20behavioral%20-%20older.pdf)<br>
