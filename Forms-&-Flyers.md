@@ -29,8 +29,9 @@ Parking spaces for the East Building must be requested when the Bay 3 reservatio
 &nbsp; [East Building parking permit](https://github.com/complexmemlab/wiki/blob/master/parking/East_Building_parking_permit.pdf)<br>
 &nbsp; [East Building parking map](https://github.com/complexmemlab/wiki/blob/master/parking/East_Building_Parking_Map.png)<br>
 
-**Demographics Forms and SAM:**<br>
+**Demographics Forms, BDI, & SAM:**<br>
 [Demographics form](https://github.com/complexmemlab/wiki/blob/master/demographic/Demographic%20form.pdf)<br>
+[Beck Depression Inventory (BDI) questionnaire](https://github.com/complexmemlab/wiki/blob/master/demographic/BDI_beck_depression_inventory.pdf)<br>
 [Survey of Autobiographical Memory (SAM) questionnaire](https://github.com/complexmemlab/wiki/blob/master/demographic/SAMQuestionnaire_2013.pdf)<br>
 
 **Neuropsych Materials:**<br>
