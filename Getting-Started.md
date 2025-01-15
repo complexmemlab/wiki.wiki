@@ -11,7 +11,7 @@ Welcome to the Complex Memory Lab! Here's what to do to get started.
             1. [Review the instructions for accessing the MRI calendars and scheduling and releasing time at the MRI facility](https://github.com/complexmemlab/wiki/blob/fa11a5819a798fcd2cc59d08415805ccdc490e22/onboarding/Scheduling%20inst.%20short%20version.docx).
     1. Additional training modules may be assigned to you. Check your Learn@Work dashboard and complete any further training requirements.
 1. Give the lab manager a photo of yourself, a brief description of your interests, a fun fact about you, and your CV for the [lab website](https://sites.wustl.edu/complexmemlab/). See examples [here](https://sites.wustl.edu/complexmemlab/people-page/).
-1. Ask the lab manager to give you access to the lab calendars (remind them that we have separate calendars for lab events and for participant scheduling).
+1. Give the lab manager your Gmail address so that they may give you access to the lab calendars. If you do not have a Gmail account, it will be helpful to create one for this purpose.
 1. Ask the lab manager to add you to the [Complex Memory Lab slack](http://complexmemorylab.slack.com).
 1. Create a GitHub account and ask the lab manager to add you to the [lab GitHub](https://github.com/complexmemlab).
 1. Ask the lab manager to give you access to the [CML Box folders](http://wustl.app.box.com/). 
