@@ -5,7 +5,7 @@ This page hosts redirects to technical resources
 - Good class with lectures and homeworks [cs for psychologists](https://github.com/ContextLab/cs-for-psych)
 
 ### R
-- someone who isn't Ata can fill this out
+- Shelly Cooper's [Intro to R online course](https://quant-orientation.profcoops.com/welcome/)
 
 ### JavaScript/jsPsych
 - jsPsych version 6.3 docs (what we use on cognition mostly) [6.3 docs](https://www.jspsych.org/6.3/)
