@@ -18,17 +18,20 @@ There are 2 testing rooms located in the CML. **Each room must be booked individ
 * All computers should be logged in to the CML & DCL Box Drive account. If a computer is logged out of Box Drive, login information is in a pinned message in the #behavioral channel in Slack.
 
 ### Running participants in person:
-* All non-SONA participants must be added to the CML REDCap database following the [instructions in steps 1-4 here](https://github.com/complexmemlab/wiki/blob/master/instructions/REDCap_PaymentForm_Guide.pdf).
+* **REDCap** All non-SONA participants must be added to the CML REDCap database following the [instructions in steps 1-4 here](https://github.com/complexmemlab/wiki/blob/master/instructions/REDCap_PaymentForm_Guide.pdf).
      * If you are using REDCap for any reason - including participant payments, logging study information, consenting, or collecting survey responses, participants must be added to the CML REDCap database regardless of recruitment method.
+* **Use the Google Calendars to book testing rooms** with your experiment name and your name as the event title.
+     * Be sure to book the correct room! Each room is booked individually. Contact the lab manager or your supervisor if you need calendar access.
+* **Participant parking** instructions, parking permits, and parking maps are available on the [Forms & Flyers page](https://github.com/complexmemlab/wiki/wiki/Forms-&-Flyers).
+     * Schedule > Bookings provides a helpful view to browse current openings.
+     * Research phone number: 314-935-0212
+     * Fund number: Contact the lab manager to ensure you are using the correct fund number for your project.
 * **Call buttons** should be given to each participant. This allows participants to alert experimenters when they need help, when they are ready to begin a new phase of the experiment, when they have finished the experiment, etc.
      * Call buttons & desks are each numbered & matched to the receivers so that experimenters know which participant is in need of assistance.
      * Chargers for call buttons & receivers are located at the small countertop by the main lab door. 
      * Be sure to turn the receivers off when you are finished for the day. Call buttons are always on. Both call buttons & receivers should be charged periodically.
      * If a call button is out of sync with a receiver, please alert the lab manager so that they can re-pair the buttons in the proper sequence.
-* **Participant parking** instructions, parking permits, and parking maps are available on the [Forms & Flyers page](https://github.com/complexmemlab/wiki/wiki/Forms-&-Flyers).
-     * Schedule > Bookings provides a helpful view to browse current openings.
-     * Research phone number: 314-935-0212
-     * Fund number: Contact the lab manager to ensure you are using the correct fund number for your project.
+
 
 ### Running participants on Prolific:
 Use the following screening criteria:
