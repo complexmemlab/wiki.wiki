@@ -4,11 +4,13 @@
 ***
 
 **Consents:**<br>
+Most of the lab's studies fall under IRB protocol # 202010173. Be sure to talk with the lab manager to confirm that you are using the correct consent form **before** beginning enrollment!<br>
 [Informed Consent - Behavior (PDF)](https://github.com/complexmemlab/wiki/blob/master/consents/Informed%20consent-CML_behavior.pdf)<br>
 [Informed Consent - EEG (PDF)](https://github.com/complexmemlab/wiki/blob/master/consents/Informed%20consent-CML_EEG.pdf)<br>
 [Informed Consent - fMRI (PDF)](https://github.com/complexmemlab/wiki/blob/master/consents/Informed%20consent-CML_fMRI.pdf)<br>
 [Consent information sheet for online studies (PDF)](https://github.com/complexmemlab/wiki/blob/master/consents/consent%20information%20sheet-online-CML.pdf)<br>
 [Consent information sheet for online studies (JPEG)](https://github.com/complexmemlab/wiki/blob/master/consents/consent_information_sheet_online_CML.jpg)<br>
+Be sure to talk with the lab manager to confirm that you are using the correct consent form before 
 [How to add informed consent to Cognition.run experiments](https://github.com/complexmemlab/wiki/wiki/Running-Experiments-on-Cognition.run#adding-a-consent-information-sheet-to-cognitionrun)<br>
 
 **Recruitment Materials:**<br>
@@ -22,7 +24,7 @@
 
 **Participant Parking:**<br>
 Parking permits for the Psychology Building must be reserved using the [PBS Participant Parking Scheduler](http://psychnet.wustl.edu/parking).<br>
-&nbsp; _note: you must be signed in to the [PBS intranet](http://psychnet.wustl.edu/new/) to use this resource._<br>
+&nbsp; _note: you must be on campus or signed in to the [WashU VPN](https://it.wustl.edu/items/connect/) to use this resource._<br>
 &nbsp; [Psychology Building parking permit](https://github.com/complexmemlab/wiki/blob/master/parking/Danforth_parking_permit.pdf)<br>
 &nbsp; [Psychology Building parking map](https://github.com/complexmemlab/wiki/blob/master/parking/Psychology_Building_Parking_Map.png)<br>
 Parking spaces for the East Building must be requested when the Bay 3 reservation is made.<br>
