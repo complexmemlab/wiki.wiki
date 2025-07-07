@@ -9,7 +9,6 @@ There are 2 testing rooms located in the CML. **Each room must be booked individ
      * Capacity: 
           * 1 participant using microphone/speakers/camera
           * 4 participants without microphone/speakers/camera (headphones available)
-
 * **CML Testing 3**: 3-person testing room located in room 402G.
      * Capacity:
           * 1 participant using microphone/speakers/camera
@@ -27,3 +26,13 @@ There are 2 testing rooms located in the CML. **Each room must be booked individ
      * Be sure to turn the receivers off when you are finished for the day. Call buttons are always on. Both call buttons & receivers should be charged periodically.
      * If a call button is out of sync with a receiver, please alert the lab manager so that they can re-pair the buttons in the proper sequence.
 * **Participant parking** instructions, parking permits, and parking maps are available on the [Forms & Flyers page](https://github.com/complexmemlab/wiki/wiki/Forms-&-Flyers).
+     * Schedule > Bookings provides a helpful view to browse current openings.
+     * Research phone number: 314-935-0212
+     * Fund number: Contact the lab manager to ensure you are using the correct fund number for your project.
+
+### Running participants on Prolific:
+Use the following screening criteria:
+* Education: Screen for people without literacy difficulties
+* Prolific: Make sure acceptance rate is 99% and the number of previous jobs is 20 or higher
+* Health: Make sure they are not dyslexic
+* Age: Young adults are typically between 18-35. Older adults are typically 65+.
