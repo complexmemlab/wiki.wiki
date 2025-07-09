@@ -37,5 +37,6 @@ There are 2 testing rooms located in the CML. **Each room must be booked individ
 Use the following screening criteria:
 * Education: Screen for people without literacy difficulties
 * Prolific: Make sure acceptance rate is 99% and the number of previous jobs is 20 or higher
-* Health: Make sure they are not dyslexic
+* Health: Make sure they are not dyslexic, have normal or corrected to normal vision, and have normal or corrected to normal hearing (if applicable)
 * Age: Young adults are typically between 18-35. Older adults are typically 65+.
+* Location: Must live in the US
