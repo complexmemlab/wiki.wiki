@@ -40,3 +40,4 @@ Use the following screening criteria:
 * Health: Make sure they are not dyslexic, have normal or corrected to normal vision, and have normal or corrected to normal hearing (if applicable)
 * Age: Young adults are typically between 18-35. Older adults are typically 65+.
 * Location: Must live in the US
+* Approval rate: 95-100
