@@ -2,7 +2,7 @@
 
 This wiki is a work in progress. If you have any suggestions or requests for content to be added, please drop a line in the CML slack workspace or bring it up during lab meeting.
 
-To get started, check out our [lab manual](https://github.com/complexmemlab/wiki/blob/master/CML_Manual.pdf).
+To get started, check out our [lab manual](https://github.com/complexmemlab/wiki/blob/master/onboarding/CML_Manual.pdf).
 
 
 ### [Getting Started](/complexmemlab/wiki/wiki/Getting-Started)<br>
