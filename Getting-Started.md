@@ -1,6 +1,6 @@
 Welcome to the Complex Memory Lab! Here's what to do to get started.
 
-1. Read the [lab manual](https://github.com/complexmemlab/wiki/blob/master/CML_Manual.pdf).
+1. Read the [lab manual](https://github.com/complexmemlab/wiki/blob/master/onboarding/CML_Manual.pdf).
 1. Complete any required safety training.
     1. Log in to [Learn@Work](https://sites.wustl.edu/learnatwork/) and complete the [compliance profile training module](https://wustl.sabacloud.com/Saba/Web_spf/SPCTNT456Site/app/me/learningeventdetail/cours000000000002161?regId=regdw000000000689496&returnurl=common%2Fsearchresults%2F00001981%2FLEARNINGEVENT,OFFERINGTEMPLATE,CERTIFICATION,CURRICULUM,OFFERING,PACKAGE,LXPCONTENT,LEARNINGPATHWAY). Based on your responses, additional training modules will be assigned to you. ([Click here for recommended answers](https://github.com/complexmemlab/wiki/blob/e8f4cc8245f2a4d744a9cec1ea037574028b748a/onboarding/compliance_profile.png).)
         1. Click on the menu at the top left of the page, then click "Me". At the bottom of the menu on the left, click "My Compliance Profile Summary" to bring up your personalized training requirements.
