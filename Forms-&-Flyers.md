@@ -30,6 +30,7 @@ Parking permits for the Psychology Building must be reserved using the [PBS Part
 Parking spaces for the East Building must be requested when the Bay 3 reservation is made.<br>
 &nbsp; [East Building parking permit](https://github.com/complexmemlab/wiki/blob/master/parking/East_Building_parking_permit.pdf)<br>
 &nbsp; [East Building parking map](https://github.com/complexmemlab/wiki/blob/master/parking/East_Building_Parking_Map.png)<br>
+&nbsp; [East Building temporary parking map - Spring 2026](https://github.com/complexmemlab/wiki/blob/ba541605cc6082c5421785187aeaf8170396722c/parking/East_Building_temp_parking.png)<br>
 
 **Demographics Forms, BDI, & SAM:**<br>
 [Demographics form](https://github.com/complexmemlab/wiki/blob/master/demographic/Demographic%20form.pdf)<br>
