@@ -8,7 +8,8 @@ Welcome to the Complex Memory Lab! Here's what to do to get started.
         1. Complete [HIPAA 101 training](https://www.myworkday.com/wustl/email-universal/inst/17816$2463/rel-task/2998$29489.htmld) and **send a copy of your training certificate to the lab manager**.
         1. Complete [MRI Level 2 safety training for WashU employees and the MR screening form](https://trainlink.wustl.edu/?target=/email-universal/inst/17816$2464/rel-task/2998$29489.htmld).
             1. Once you have completed Level 2 training and the MR screen, contact Linda Hood ([vhood@wustl.edu](mailto:vhood@wustl.edu)) to schedule a safety tour.
-            1. [Review the instructions for accessing the MRI calendars and scheduling and releasing time at the MRI facility](https://github.com/complexmemlab/wiki/blob/fa11a5819a798fcd2cc59d08415805ccdc490e22/onboarding/Scheduling%20inst.%20short%20version.docx).
+            1. **Both the online training and in-person safety tour must be completed before you may join scans as a level 2 buddy.**
+            1. [Review the instructions for accessing the MRI calendars and scheduling and releasing time at the MRI facility](https://github.com/complexmemlab/wiki/blob/2f2e7bba17d2f3fcb601fdcc371e825339cd70f4/onboarding/Scheduling%20inst.%20short%20version.pdf).
     1. Additional training modules may be assigned to you. Check your Learn@Work dashboard and complete any further training requirements.
 1. Give the lab manager a photo of yourself, a brief description of your interests, a fun fact about you, and your CV for the [lab website](https://sites.wustl.edu/complexmemlab/). See examples [here](https://sites.wustl.edu/complexmemlab/people-page/).
 1. Give the lab manager your Gmail address so that they may give you access to the lab calendars. If you do not have a Gmail account, it will be helpful to create one for this purpose.
