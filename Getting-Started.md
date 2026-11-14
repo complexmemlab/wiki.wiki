@@ -20,6 +20,6 @@ Welcome to the Complex Memory Lab! Here's what to do to get started.
     * _Recommended: Install the [Box desktop app](https://www.box.com/resources/downloads)._
 1. Create an account in [MyIRB](https://myirb.wusm.wustl.edu/home.page) and ask the lab manager to add you to the appropriate protocol(s). You must indicate your level of education in your MyIRB profile before you can be added to an IRB protocol.
 1. Ask the lab manager to add you to the complexmemlab@wustl.edu inbox.
-1. The [department intranet](https://pbsintranet.wustl.edu/) can be accessed either on campus or off campus with your WUSTL login - this may be a helpful source of information. You can also access the room scheduler and parking scheduler here. If you have not accessed the department intranet before, you will need to email David Archer at [david@wustl.edu](mailto:david@wustl.edu) to request access.
+1. The [department intranet](https://psych.washu.edu/pbs-intranet) can be accessed either on campus or off campus with your WUSTL login - this may be a helpful source of information. You can also access the room scheduler and parking scheduler here. If you have not accessed the department intranet before, you will need to email David Archer at [david@wustl.edu](mailto:david@wustl.edu) to request access.
 1. We use [Sona](https://wupsych.sona-systems.com) to recruit undergrad participants for our tasks for class credit. You should [make a researcher account](http://eyes.wustl.edu/pool/researcher/researcher.html).
 
