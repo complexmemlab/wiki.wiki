@@ -49,3 +49,6 @@ Parking spaces for the East Building must be requested when the Bay 3 reservatio
 [Trail Making Test](https://github.com/complexmemlab/wiki/blob/master/neuropsych/Trail%20making%20test.pdf)<br>
 [Verbal Fluency Test](https://github.com/complexmemlab/wiki/blob/master/neuropsych/number%20span%20test.pdf)<br>
 
+**Participant Payment Forms:**<br>
+[Check Request Form](https://github.com/complexmemlab/wiki/blob/2807eb60d2271ed54160229f5b7e80c29a501dcc/instructions/Check%20request%20for%20research%20participants.pdf)
+
